@@ -1,8 +1,8 @@
 # PETIR BAY GP: 3 laps, 4 drivers, 12 corners, 1 storm bridge — out-brake the lightning at Teluk Petir
 
 [![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/best-racing-game-20261202-2000/muhamadyusufseptian6-lab/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/best-racing-game-20261202-2000/muhamadyusufseptian6-lab/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/muhamadyusufseptian6-lab/makefun-best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/muhamadyusufseptian6-lab/makefun-best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 **Out-brake Mira, Dimas and Sari around Teluk Petir — and beat the storm home.** An original top-down racing game for the [Make the best racing game](https://make.fun/bounty/best-racing-game-20261202-2000) bounty ($100, top 50 share the pot). You start P4. The field stays close. The bridge has no runoff. The storm cuts grip.
 
